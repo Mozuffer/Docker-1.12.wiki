@@ -1,5 +1,5 @@
-Welcome to the Docker-1.12 wiki!
-yum -y update
+Welcome to the Docker-1.12 wiki! <br/>
+yum -y update <br/>
 yum -y install yum-utils 
 yum-config-manager --add-repo https://yum.dockerproject.org/repo/main/centos/7
 yum -y update 
